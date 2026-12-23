@@ -30,6 +30,16 @@
 - [全文生成と部分訳の比較](research/README.md#generation)
 - [軽量化と結論](research/README.md#size)
 
+## [別冊　校正システムの構成と比較実験](research/architectures.md)
+
+校正案を人が確認する DeQwen Guard から、複数の案の良い箇所を組み合わせる部分合議まで、構成図と実験結果をまとめました。
+
+- [Guard の警告と Advisor の候補選択](research/architectures.md#guard)
+- [6モデルで比べた全文生成と差分生成](research/architectures.md#patch)
+- [4系統の専門家を呼ぶ順序と打ち切り条件](research/architectures.md#experts)
+- [部分合議・学習型の採点・係り受けの検査](research/architectures.md#parts)
+- [一語だけの逆変換と中国語の再翻訳](research/architectures.md#retry)
+
 ## おわりに
 
 最初は、日本語の回答に時々混ざる外国語を、ちょっと直したかっただけでした。
