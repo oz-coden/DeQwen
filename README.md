@@ -18,4 +18,22 @@
 
 **部分訳の改善は全文にも及ぶか。** LoRAによる追加学習で0.5Bと1.5Bの両方が部分訳で改善しました。一方、全文修正と原文維持では改善が見られませんでした。
 
-[研究報告](research/README.md)では、前身の DeQwen で人手による校正に苦労した経緯や、意味の変化を自動で検査するために派生した [Cosemantic](https://github.com/oz-coden/Cosemantic) の限界もまとめました。辞書の置換規則を逆向きに使って学習例を作った実験と、訳語候補を順位付けする Qwenslator Ranker の結果も掲載しています。
+## 研究報告の目次
+
+- [モデルの選定と評価方針](research/README.md#models)
+- [実験の発端と人手レビュー、Cosemanticへの派生](research/README.md#deqwen)
+- [LLM-jpを含む4モデルの比較と学習条件](research/README.md#training)
+- [多数決で見送った修正](research/README.md#voting)
+- [辞書を逆向きに使った学習例の作成](research/README.md#reverse)
+- [訳す箇所の選び方と原文の保護](research/README.md#local)
+- [Qwenslator Rankerによる候補の順位付け](research/README.md#ranker)
+- [全文生成と部分訳の比較](research/README.md#generation)
+- [軽量化と結論](research/README.md#size)
+
+## おわりに
+
+最初は、日本語の回答に時々混ざる外国語を、ちょっと直したかっただけでした。
+
+ところが、校正を自動化するために、私自身が原文と校正案をひたすら読み比べることになりました。これが一番きつかったです。どうにかこの作業も自動化できないかと考えた結果、文章の意味が変わっていないかを判定する [Cosemantic](https://github.com/oz-coden/Cosemantic) という別のプロジェクトまで始めていました。
+
+**今回の教訓は、個人でLLMの追加学習に気軽に手を出してはいけない、ということです。もう懲り懲りです。**
