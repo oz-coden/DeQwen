@@ -1,5 +1,7 @@
 # Qwenslator 研究報告
 
+[別冊　校正システムの構成と比較実験](architectures.md) ｜ [DeQwen Guard](architectures.md#guard) ｜ [差分生成](architectures.md#patch) ｜ [4系統の呼び出し順](architectures.md#experts) ｜ [部分合議](architectures.md#parts)
+
 日本語に紛れた外国語を直すとき、どこまでモデルに書き換えを任せられるかを調べた。最大の課題は、同じ英単語でも文脈によって訳すべき場合と残すべき場合があることだった。
 
 たとえば「設定を save する」は「設定を保存する」と直したい。一方、「関数名は `save` です」の `save` は、訳すと何を指していたかが分からなくなる。
