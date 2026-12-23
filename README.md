@@ -18,27 +18,13 @@
 
 **部分訳の改善は全文にも及ぶか。** LoRAによる追加学習で0.5Bと1.5Bの両方が部分訳で改善しました。一方、全文修正と原文維持では改善が見られませんでした。
 
-## 研究報告の目次
+## 研究記録
 
-- [モデルの選定と評価方針](research/README.md#models)
-- [実験の発端と人手レビュー、Cosemanticへの派生](research/README.md#deqwen)
-- [LLM-jpを含む4モデルの比較と学習条件](research/README.md#training)
-- [多数決で見送った修正](research/README.md#voting)
-- [辞書を逆向きに使った学習例の作成](research/README.md#reverse)
-- [訳す箇所の選び方と原文の保護](research/README.md#local)
-- [Qwenslator Rankerによる候補の順位付け](research/README.md#ranker)
-- [全文生成と部分訳の比較](research/README.md#generation)
-- [軽量化と結論](research/README.md#size)
-
-## [別冊　校正システムの構成と比較実験](research/architectures.md)
-
-校正案を人が確認する DeQwen Guard から、複数の案の良い箇所を組み合わせる部分合議まで、構成図と実験結果をまとめました。
-
-- [Guard の警告と Advisor の候補選択](research/architectures.md#guard)
-- [6モデルで比べた全文生成と差分生成](research/architectures.md#patch)
-- [4系統の専門家を呼ぶ順序と打ち切り条件](research/architectures.md#experts)
-- [部分合議・学習型の採点・係り受けの検査](research/architectures.md#parts)
-- [一語だけの逆変換と中国語の再翻訳](research/architectures.md#retry)
+- [研究報告の目次](research/README.md)　DeQwenの発端から文脈の比較、追加学習、辞書による訳語選択まで
+- [構成別の比較実験](research/architectures.md)　Guard、Advisor、差分生成、専門家の段階呼び出しと部分合議
+- [学習例の再利用と7Bへの問い合わせ](research/more.md)　新規例の追加、初期例の再提示、表記揺れを考慮した採点
+- [軽量化とローカル推論](research/size.md)　6モデルの疑似量子化とブラウザ・Pythonでの試作
+- [総括](research/summary.md)　どこまで自動化でき、何が人の手に残ったか
 
 ## おわりに
 
